@@ -94,7 +94,7 @@ Tested on Ubuntu 24.04 with GNU Radio 3.10 and Python 3.12. Debian, Kali, Dragon
 Debian-based distributions use the same package names.
 
 ```bash
-git clone https://github.com/<you>/sdrflag.git
+git clone https://github.com/AlphaNorse/SDRFlag/sdrflag.git
 cd sdrflag
 make install          # apt packages (sudo) + pip packages, then shows what was found
 ```
