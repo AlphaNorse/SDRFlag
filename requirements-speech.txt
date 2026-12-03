@@ -1,0 +1,3 @@
+# Optional: much more accurate speech recognition. Downloads a model on first use.
+# Select the model with SDRFLAG_WHISPER_MODEL=tiny|base|small|medium (default: base)
+openai-whisper

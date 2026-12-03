@@ -1,0 +1,19 @@
+# System packages (Debian / Ubuntu / Kali / DragonOS). Installed by: make deps
+# --- required ---
+python3
+python3-pip
+python3-numpy
+gnuradio
+# --- decoders called by sdrflag (each one is optional: missing tools are reported and skipped) ---
+sox
+multimon-ng
+direwolf
+ffmpeg
+zbar-tools
+steghide
+tesseract-ocr
+codec2
+# --- SDR hardware (live capture / band scan) ---
+gr-osmosdr
+# --- test-signal generator only (re-creating the GRCon22 capture) ---
+gr-rds

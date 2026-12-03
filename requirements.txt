@@ -1,0 +1,3 @@
+# Python packages (GNU Radio itself comes from the system package manager: see apt-packages.txt)
+numpy>=1.22
+pocketsphinx>=5.0          # offline speech-to-text (spoken / phonetic-alphabet flags)
